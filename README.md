@@ -121,6 +121,10 @@ Completed the three-course specialization covering:
 - Advanced Learning Algorithms
 - Unsupervised Learning, Recommenders and Reinforcement Learning
 
+
+[![View Certificate](https://img.shields.io/badge/View_Certificate-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/PAVHIYCLO4CU)
+
+
 ## Technical Skills
 
 | Domain | Technologies |
