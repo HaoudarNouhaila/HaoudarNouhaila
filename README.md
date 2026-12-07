@@ -41,10 +41,10 @@ Interested in Deep Learning, Computer Vision, NLP, Generative AI and AI research
 
 ## Certifications
 
-| Certification | Issuing Organization | Date | Credential |
+| Certification | Issuing Organization | Credential |
 |---|---|---|---|
-| Deep Learning Specialization | DeepLearning.AI | Dec 2026 | [View Certificate](https://www.coursera.org/account/accomplishments/specialization/CEI8CO4TNCXM) |
-| Machine Learning Specialization | Stanford Online & DeepLearning.AI | Oct 2026 | [View Certificate](https://www.coursera.org/account/accomplishments/specialization/PAVHIYCLO4CU) |
+| Deep Learning Specialization | DeepLearning.AI | [View Certificate](https://www.coursera.org/account/accomplishments/specialization/CEI8CO4TNCXM) |
+| Machine Learning Specialization | Stanford Online & DeepLearning.AI | [View Certificate](https://www.coursera.org/account/accomplishments/specialization/PAVHIYCLO4CU) |
 
 ## Technical Skills
 
